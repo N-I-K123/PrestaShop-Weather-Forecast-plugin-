@@ -1,0 +1,11 @@
+.pogoda-widget {
+  background: #f5f8fb;
+  border: 1px solid #d3d8e0;
+  padding: 12px;
+  border-radius: 4px;
+}
+
+.pogoda-widget .pogoda-title {
+  font-weight: 600;
+}
+

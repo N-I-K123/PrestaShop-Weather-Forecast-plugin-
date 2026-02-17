@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>pogoda</name>
+    <displayName>Pogoda Weather</displayName>
+    <version>1.0.0</version>
+    <description>Simple weather widget with configuration GUI.</description>
+    <author>Your Name</author>
+    <tab>front_office_features</tab>
+    <confirmUninstall>Are you sure you want to uninstall the weather module?</confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+    <limited_countries></limited_countries>
+</module>
+
